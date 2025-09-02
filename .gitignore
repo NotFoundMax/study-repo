@@ -1,0 +1,19 @@
+# Archivos compilados
+*.class
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# Maven / Gradle
+target/
+build/
+out/
